@@ -12,7 +12,7 @@
 
 *Put any MCP agent's tool executions behind a deterministic policy gate: **Allowed**, **Held for Human Approval**, or **Blocked** — with every decision cryptographically sealed into a hash-chained audit ledger.*
 
-[Live Demo Console](https://abhed.onrender.com) · [Abhed Engine Core (hackarena)](https://github.com/HarshDubey23/hackarena) · [Report Bug](https://github.com/HarshDubey23/abhed-mcp/issues)
+[Live Demo Console](https://abhed.onrender.com) · [Abhed (the gate and ledger)](https://github.com/HarshDubey23/abhed) · [Report Bug](https://github.com/HarshDubey23/abhed-mcp/issues)
 
 ---
 
