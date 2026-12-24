@@ -7,12 +7,13 @@
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-green?logo=node.js)](https://nodejs.org/)
 [![Ed25519 Signed](https://img.shields.io/badge/Ledger-Ed25519_Signed-blue)](#)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-success)](#)
-[![Live Demo](https://img.shields.io/badge/Console-abhed.onrender.com-orange)](https://abhed.onrender.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 *Put any MCP agent's tool executions behind a deterministic policy gate: **Allowed**, **Held for Human Approval**, or **Blocked** — with every decision cryptographically sealed into a hash-chained audit ledger.*
 
-[Live Demo Console](https://abhed.onrender.com) · [Abhed (the gate and ledger)](https://github.com/HarshDubey23/abhed) · [Report Bug](https://github.com/HarshDubey23/abhed-mcp/issues)
+[Setup video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-mcp-guide.mp4) · [Abhed (the gate and ledger)](https://github.com/HarshDubey23/abhed) · [Report Bug](https://github.com/HarshDubey23/abhed-mcp/issues)
+
+> The hosted server at `abhed.onrender.com` is offline for now. [Run Abhed yourself](https://github.com/HarshDubey23/abhed#10-run-it-yourself) and set `ABHED_URL` to its address, for example `http://localhost:3000`.
 
 ---
 
