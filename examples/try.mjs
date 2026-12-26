@@ -3,7 +3,7 @@
  * Check your connection before wiring up a client. This speaks MCP over stdio to the real server, exactly as Cursor
  * or Claude Desktop would, and walks through each outcome. Press Enter to take each step.
  *
- *   ABHED_AGENT_KEY=kv_live_... ABHED_URL=https://abhed.onrender.com npm run try
+ *   ABHED_AGENT_KEY=kv_live_... ABHED_URL=http://localhost:3000 npm run try
  *
  * It uses an agent key from a banking company in Abhed, and it issues a real request to refund ₹40,000 on the
  * fictional customer C-1029, so point it at a demo company.
