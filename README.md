@@ -13,7 +13,7 @@
 
 [Setup video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-mcp-guide.mp4) · [Abhed (the gate and ledger)](https://github.com/HarshDubey23/abhed) · [Report Bug](https://github.com/HarshDubey23/abhed-mcp/issues)
 
-> The hosted server at `abhed.onrender.com` is offline for now. [Run Abhed yourself](https://github.com/HarshDubey23/abhed#10-run-it-yourself) and set `ABHED_URL` to its address, for example `http://localhost:3000`.
+> The Render demo at `abhed.onrender.com` is offline. [Run Abhed locally](https://github.com/HarshDubey23/abhed#10-run-it-yourself) and set `ABHED_URL` to `http://localhost:3000` (or the address of your own Abhed server).
 
 ---
 
@@ -72,7 +72,7 @@ Autonomous AI agents in tools like Cursor, Claude Desktop, and VS Code have raw 
 Check your key first. This speaks MCP to the real server and walks through each outcome, one step at a time:
 
 ```bash
-ABHED_AGENT_KEY=kv_live_your_key ABHED_URL=https://abhed.onrender.com npm run try
+ABHED_AGENT_KEY=kv_live_your_key ABHED_URL=http://localhost:3000 npm run try
 ```
 
 Then add `abhed` to your client configuration with a single block:
@@ -86,7 +86,7 @@ Then add `abhed` to your client configuration with a single block:
       "args": ["-y", "github:HarshDubey23/abhed-mcp"],
       "env": {
         "ABHED_AGENT_KEY": "<your-agent-key>",
-        "ABHED_URL": "https://abhed.onrender.com"
+        "ABHED_URL": "http://localhost:3000"
       }
     }
   }
@@ -105,6 +105,7 @@ Then add `abhed` to your client configuration with a single block:
       "args": ["-y", "github:HarshDubey23/abhed-mcp"],
       "env": {
         "ABHED_AGENT_KEY": "<your-agent-key>",
+        "ABHED_URL": "http://localhost:3000",
         "ABHED_APPROVAL_WAIT_SECONDS": "90"
       }
     }
@@ -122,7 +123,7 @@ Add to your extension's MCP server settings under the `mcpServers` object.
 | Variable | Default | Description |
 |---|---|---|
 | `ABHED_AGENT_KEY` | *(Required)* | Secret agent token generated from the Abhed console |
-| `ABHED_URL` | `https://abhed.onrender.com` | Target Abhed server deployment endpoint |
+| `ABHED_URL` | `http://localhost:3000` | Target Abhed server endpoint (run Abhed locally; the Render demo is offline) |
 | `ABHED_TASK` | `Task from MCP client` | Default task scope if agent does not declare one |
 | `ABHED_SUBJECT` | *None* | Constrains agent execution to a specific customer or resource ID |
 | `ABHED_APPROVAL_WAIT_SECONDS` | `60` | Duration to wait for human operator approval before returning an asynchronous polling ID |
